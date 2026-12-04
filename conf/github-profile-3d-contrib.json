@@ -1,0 +1,15 @@
+[
+  {
+    "type": "gitblock",
+    "fileName": "profile-dark-3d.svg",
+    "backgroundColor": "#02020a",
+    "foregroundColor": "#e6e6ff",
+    "strongColor": "rgb(255,120,255)",
+    "weakColor": "#4a4a66",
+    "radarColor": "rgb(0,255,200)",
+    "growingAnimation": true,
+    "saturation": "80%",
+    "contribLightness": ["15%", "30%", "45%", "60%", "75%"],
+    "hueRatio": -10
+  }
+]
