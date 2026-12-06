@@ -1,44 +1,33 @@
-
 name: Generate Snake Animation
 
 on:
-  # Generate every 6 hours
   schedule:
     - cron: "0 */6 * * *"
-
-  # Allow manual execution
   workflow_dispatch:
-
-  # Run whenever code is pushed to main
   push:
     branches:
       - main
 
-# Allow GitHub Actions to push generated files
 permissions:
   contents: write
 
 jobs:
   generate:
     runs-on: ubuntu-latest
-
     steps:
-      # Checkout repository
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      # Generate contribution graph snake
-      - name: Generate Snake Animation
-        uses: Platane/snk@v4
+      - name: Generate snake animation
+        uses: Platane/snk@v3
         with:
           github_user_name: Abhishekmathanagi
           outputs: |
             dist/snake.svg?color_snake=%23e0aaff&color_dots=%230d0221,%233c096c,%235a189a,%237b2cbf,%239d4edd
             dist/snake.gif?color_snake=%23e0aaff&color_dots=%230d0221,%233c096c,%235a189a,%237b2cbf,%239d4edd&color_background=%230d0221
 
-      # Push generated files to the output branch
-      - name: Push Snake Animation
-        uses: crazy-max/ghaction-github-pages@v3
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
