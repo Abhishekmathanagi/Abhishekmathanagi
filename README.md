@@ -50,6 +50,7 @@ abhishek@github:~$ _
 ```
 
 <br>
+
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -106,10 +107,13 @@ abhishek@github:~$ _
 
 ## 🐍 Where My Contributions Live
 
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/snake.gif" alt="a snake eating my contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake.svg" />
+  <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
@@ -119,20 +123,8 @@ abhishek@github:~$ _
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Abhishekmathanagi&show_icons=true&theme=radical&bg_color=0d0221&title_color=9D4EDD&icon_color=C77DFF&text_color=E0AAFF&border_color=6A0DAD" width="48%" />
+<img src="https://gh-readme-profile.vercel.app/api?username=Abhishekmathanagi&theme=dark&bg_color=0d0221&title_color=9D4EDD&icon_color=C77DFF&text_color=E0AAFF&border_color=6A0DAD&username_color=E0AAFF" width="48%" />
 <img src="https://streak-stats.demolab.com/?user=Abhishekmathanagi&theme=radical&background=0d0221&ring=9D4EDD&fire=C77DFF&currStreakLabel=E0AAFF&border=6A0DAD" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishekmathanagi&layout=compact&theme=radical&bg_color=0d0221&title_color=9D4EDD&text_color=E0AAFF&border_color=6A0DAD" width="48%" />
-
-</div>
-
-<br>
-
-## 🏆 Trophies
-
-<div align="center">
-
-![trophy](https://github-profile-trophy.vercel.app/?username=Abhishekmathanagi&theme=dracula&no-frame=true&row=2&column=4)
 
 </div>
 
