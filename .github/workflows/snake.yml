@@ -1,0 +1,32 @@
+name: generate snake animation
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: generate snake animation
+        uses: Platane/snk@v4
+        with:
+          github_user_name: Abhishekmathanagi
+          outputs: |
+            dist/snake.svg?color_snake=%23e0aaff&color_dots=%230d0221,%233c096c,%235a189a,%237b2cbf,%239d4edd
+            dist/snake.gif?color_snake=%23e0aaff&color_dots=%230d0221,%233c096c,%235a189a,%237b2cbf,%239d4edd&color_background=%230d0221
+      - name: push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
