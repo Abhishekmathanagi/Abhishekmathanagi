@@ -2,6 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3c096c,100:9d4edd&height=220&section=header&text=ABHISHEK%20MATHANGI&fontSize=42&fontColor=E0AAFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Agentic%20AI%20%7C%20LLMs%20%7C%20RAG&descAlignY=58&descSize=18" />
 <br>
+
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=850&lines=Designing+Retrieval-Augmented+Generation+Systems;Building+Applications+with+Large+Language+Models;Python+%7C+Backend+%26+ML+Engineering;Deploying+Scalable+Solutions+on+Google+Cloud)
 
 <br>
@@ -31,12 +32,12 @@ abhishek@github:~$ neofetch
                                  Theme: Dark Purple
 
 abhishek@github:~$ whoami
-> Aspiring AI engineer focused on building reliable, agentic AI systems.
+> Aspiring AI engineer building reliable, production-ready agentic systems.
 
 abhishek@github:~$ cat focus.txt
-> Building with LangChain and retrieval-augmented generation pipelines.
+> Designing LangChain and retrieval-augmented generation (RAG) pipelines.
 > Strengthening data structures, algorithms, and cloud fundamentals.
-> Taking projects end-to-end: notebook, model, API, container, deployment.
+> Shipping projects end-to-end: notebook, model, API, container, deployment.
 
 abhishek@github:~$ contact --list
 > LinkedIn   : linkedin.com/in/abhishek-mathangi
@@ -100,6 +101,17 @@ abhishek@github:~$ contact --list
 
 <br>
 
+## GitHub Statistics
+
+<div align="center">
+
+<img src="https://gh-readme-profile.vercel.app/api?username=Abhishekmathanagi&theme=dark&bg_color=0d0221&title_color=9D4EDD&icon_color=C77DFF&text_color=E0AAFF&border_color=6A0DAD&username_color=E0AAFF" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=Abhishekmathanagi&theme=radical&background=0d0221&ring=9D4EDD&fire=C77DFF&currStreakLabel=E0AAFF&border=6A0DAD" width="48%" />
+
+</div>
+
+<br>
+
 ## Contribution Activity
 
 <div align="center">
@@ -109,17 +121,6 @@ abhishek@github:~$ contact --list
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake.svg" />
   <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake-dark.svg" />
 </picture>
-
-</div>
-
-<br>
-
-## GitHub Statistics
-
-<div align="center">
-
-<img src="https://gh-readme-profile.vercel.app/api?username=Abhishekmathanagi&theme=dark&bg_color=0d0221&title_color=9D4EDD&icon_color=C77DFF&text_color=E0AAFF&border_color=6A0DAD&username_color=E0AAFF" width="48%" />
-<img src="https://streak-stats.demolab.com/?user=Abhishekmathanagi&theme=radical&background=0d0221&ring=9D4EDD&fire=C77DFF&currStreakLabel=E0AAFF&border=6A0DAD" width="48%" />
 
 </div>
 
