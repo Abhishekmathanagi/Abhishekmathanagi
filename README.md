@@ -6,9 +6,7 @@
 
 <br><br>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=600&lines=Building+with+LangChain+%2B+RAG;Exploring+Agentic+AI+Systems;Python+%7C+PyTorch+%7C+TensorFlow;n8n+%7C+AWS+%7C+GCP+%7C+Docker;Always+learning%2C+always+shipping)
-
-<br>
+<img src="https://user-images.githubusercontent.com/74038190/213760710-201a57d2-95f1-45c7-b910-44faf209d2f8.gif" width="480">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek_Mathangi-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-mathangi/)
 [![Gmail](https://img.shields.io/badge/Email-abhishekmathangi05@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=9D4EDD)](mailto:abhishekmathangi05@gmail.com)
