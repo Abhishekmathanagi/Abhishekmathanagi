@@ -4,12 +4,16 @@
     "fileName": "profile-dark-purple.svg",
     "backgroundColor": "#0d0221",
     "foregroundColor": "#e0aaff",
-    "strongColor": "#c77dff",
+    "strongColor": "#f0d9ff",
     "weakColor": "#3c096c",
-    "radarColor": "#9d4edd",
+    "radarColor": "#c77dff",
     "growingAnimation": true,
-    "saturation": "70%",
-    "contribLightness": ["20%", "35%", "50%", "65%", "80%"],
-    "hueRatio": -5
+    "contribColors": [
+      "#1a0a2e",
+      "#3c096c",
+      "#5a189a",
+      "#9d4edd",
+      "#e0aaff"
+    ]
   }
 ]
