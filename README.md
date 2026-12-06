@@ -18,40 +18,38 @@
 
 ## 🧠 About Me
 
-```yaml
-agent:
-  name: Abhishek Mathangi
-  role: Aspiring AI Engineer
-  specialization: [Agentic AI, LLM Systems, RAG Pipelines]
-  status: "always training, never fully converged"
+```
+abhishek@github:~$ neofetch
 
-  core_directives:
-    - ingest: "messy, real-world data"
-    - transform: "raw signals into deployable models"
-    - automate: "repetitive work, via n8n workflows"
-    - deploy: "FastAPI services, containerized with Docker"
+        ▄▄▄▄▄▄▄▄▄▄▄▄▄            abhishek@github
+      ▄███████████████▄          ----------------
+     ███▀▀▀▀▀▀▀▀▀▀▀▀▀███         OS: Human.exe (probably)
+     ██▌    ●     ●   ▐██        Role: Aspiring AI Engineer
+     ██▌        ▼       ▐██      Focus: Agentic AI · RAG · LLMs
+     ███▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄███       Stack: Python · PyTorch · TensorFlow
+      ▀███████████████▀         Backend: FastAPI + Pydantic
+        ▀▀▀▀▀▀▀▀▀▀▀▀▀           Automation: n8n
+                                 Cloud: AWS · GCP · Docker · K8s
+                                 Uptime: debugging since 2021
+                                 Theme: Dark Purple [Night Mode]
 
-  current_focus:
-    building_agents: true
-    retrieval_augmented_generation: true
-    reinforcing_fundamentals: [DSA, "Cloud (AWS/GCP)", Kubernetes]
+abhishek@github:~$ whoami
+> An aspiring AI engineer who turns messy data into deployable agents.
 
-  personality_weights:
-    curiosity: 0.95
-    dark_mode_preference: 1.0
-    coffee_dependency: 0.80
-    debugging_patience: 0.60   # improving with each sprint
+abhishek@github:~$ cat focus.txt
+> Building with LangChain + RAG pipelines.
+> Strengthening DSA and cloud fundamentals alongside ML.
+> Shipping things end-to-end: notebook -> model -> API -> container.
 
-  contact:
-    linkedin: "linkedin.com/in/abhishek-mathangi"
-    email: "abhishekmathangi05@gmail.com"
-    instagram: "@_abhi_1443_"
+abhishek@github:~$ contact --list
+> linkedin   : linkedin.com/in/abhishek-mathangi
+> email      : abhishekmathangi05@gmail.com
+> instagram  : @_abhi_1443_
 
-  disclaimer: "No hallucinations were used in the making of this profile. Probably."
+abhishek@github:~$ _
 ```
 
 <br>
-
 ## 🛠️ Tech Stack
 
 **Languages**
