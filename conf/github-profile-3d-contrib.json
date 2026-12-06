@@ -1,15 +1,15 @@
 [
   {
     "type": "gitblock",
-    "fileName": "profile-dark-3d.svg",
-    "backgroundColor": "#02020a",
-    "foregroundColor": "#e6e6ff",
-    "strongColor": "rgb(255,120,255)",
-    "weakColor": "#4a4a66",
-    "radarColor": "rgb(0,255,200)",
+    "fileName": "profile-dark-purple.svg",
+    "backgroundColor": "#0d0221",
+    "foregroundColor": "#e0aaff",
+    "strongColor": "#c77dff",
+    "weakColor": "#3c096c",
+    "radarColor": "#9d4edd",
     "growingAnimation": true,
-    "saturation": "80%",
-    "contribLightness": ["15%", "30%", "45%", "60%", "75%"],
-    "hueRatio": -10
+    "saturation": "70%",
+    "contribLightness": ["20%", "35%", "50%", "65%", "80%"],
+    "hueRatio": -5
   }
 ]
