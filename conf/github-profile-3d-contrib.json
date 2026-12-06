@@ -1,11 +1,11 @@
 [
   {
-    "type": "gitblock",
+    "type": "normal",
     "fileName": "profile-dark-purple.svg",
     "backgroundColor": "#0d0221",
     "foregroundColor": "#e0aaff",
     "strongColor": "#f0d9ff",
-    "weakColor": "#3c096c",
+    "weakColor": "#5a4a73",
     "radarColor": "#c77dff",
     "growingAnimation": true,
     "contribColors": [
