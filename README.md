@@ -111,13 +111,11 @@ agent:
 
 ## 🐍 Where My Contributions Live
 
+## 🐍 Where My Contributions Live
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/snake.svg" />
-  <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/snake.svg" />
-</picture>
+<img src="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/snake.gif" alt="a snake eating my contribution graph" />
 
 </div>
 
