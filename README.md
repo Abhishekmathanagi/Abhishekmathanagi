@@ -2,7 +2,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3c096c,100:9d4edd&height=220&section=header&text=ABHISHEK%20MATHANGI&fontSize=42&fontColor=E0AAFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Agentic%20AI%20%7C%20LLMs%20%7C%20RAG&descAlignY=58&descSize=18" />
 <br>
+
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=600&lines=Designing+Retrieval-Augmented+Generation+Systems;Building+Applications+with+Large+Language+Models;Python+%7C+Backend+%26+ML+Engineering;Deploying+Scalable+Solutions+on+Google+Cloud)
+
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek_Mathangi-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-mathangi/)
@@ -14,42 +16,38 @@
 
 <br>
 
-## 🧠 About Me
+## About Me
 
 ```
 abhishek@github:~$ neofetch
 
         ▄▄▄▄▄▄▄▄▄▄▄▄▄            abhishek@github
       ▄███████████████▄          ----------------
-     ███▀▀▀▀▀▀▀▀▀▀▀▀▀███         OS: Human.exe (probably)
-     ██▌    ●     ●   ▐██        Role: Aspiring AI Engineer
-     ██▌        ▼       ▐██      Focus: Agentic AI · RAG · LLMs
-     ███▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄███       Stack: Python · PyTorch · TensorFlow
-      ▀███████████████▀         Backend: FastAPI + Pydantic
-        ▀▀▀▀▀▀▀▀▀▀▀▀▀           Automation: n8n
-                                 Cloud: AWS · GCP · Docker · K8s
-                                 Uptime: debugging since 2021
-                                 Theme: Dark Purple [Night Mode]
+     ███▀▀▀▀▀▀▀▀▀▀▀▀▀███         Role: Aspiring AI Engineer
+     ██▌    ●     ●   ▐██        Focus: Agentic AI · RAG · LLMs
+     ██▌        ▼       ▐██      Stack: Python · PyTorch · TensorFlow
+     ███▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄███       Backend: FastAPI · Pydantic
+      ▀███████████████▀         Automation: n8n
+        ▀▀▀▀▀▀▀▀▀▀▀▀▀           Cloud: AWS · GCP · Docker · Kubernetes
+                                 Theme: Dark Purple
 
 abhishek@github:~$ whoami
-> An aspiring AI engineer who turns messy data into deployable agents.
+> Aspiring AI engineer focused on building reliable, agentic AI systems.
 
 abhishek@github:~$ cat focus.txt
-> Building with LangChain + RAG pipelines.
-> Strengthening DSA and cloud fundamentals alongside ML.
-> Shipping things end-to-end: notebook -> model -> API -> container.
+> Building with LangChain and retrieval-augmented generation pipelines.
+> Strengthening data structures, algorithms, and cloud fundamentals.
+> Taking projects end-to-end: notebook, model, API, container, deployment.
 
 abhishek@github:~$ contact --list
-> linkedin   : linkedin.com/in/abhishek-mathangi
-> email      : abhishekmathangi05@gmail.com
-> instagram  : @_abhi_1443_
-
-abhishek@github:~$ _
+> LinkedIn   : linkedin.com/in/abhishek-mathangi
+> Email      : abhishekmathangi05@gmail.com
+> Instagram  : @_abhi_1443_
 ```
 
 <br>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -96,28 +94,28 @@ abhishek@github:~$ _
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=9D4EDD)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=9D4EDD)
 
-**Data Viz / BI & Fundamentals**
+**Data Visualization & Fundamentals**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-000000?style=for-the-badge&logo=powerbi&logoColor=9D4EDD)
 ![DSA](https://img.shields.io/badge/DSA-000000?style=for-the-badge&logoColor=9D4EDD)
 
 <br>
 
-## 🐍 Where My Contributions Live
+## Contribution Activity
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake.svg" />
-  <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake-dark.svg" />
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/Abhishekmathanagi/Abhishekmathanagi/output/github-snake-dark.svg" />
 </picture>
 
 </div>
 
 <br>
 
-## 📊 GitHub Stats
+## GitHub Statistics
 
 <div align="center">
 
@@ -128,7 +126,7 @@ abhishek@github:~$ _
 
 <br>
 
-## 🌌 My Contributions in 3D
+## Contributions in 3D
 
 <div align="center">
 
@@ -142,6 +140,6 @@ abhishek@github:~$ _
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9d4edd,100:0d0221&height=120&section=footer" />
 
-💜 Thanks for stopping by — let's build something with AI together.
+Thank you for visiting my profile.
 
 </div>
