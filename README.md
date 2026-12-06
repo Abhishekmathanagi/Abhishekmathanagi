@@ -1,7 +1,7 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3c096c,100:9d4edd&height=220&section=header&text=ABHISHEK%20MATHANGI&fontSize=42&fontColor=E0AAFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Agentic%20AI%20%7C%20LLMs%20%7C%20RAG&descAlignY=58&descSize=18" />
-<br><br>
+<br>
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=600&lines=Designing+Retrieval-Augmented+Generation+Systems;Building+Applications+with+Large+Language+Models;Python+%7C+Backend+%26+ML+Engineering;Deploying+Scalable+Solutions+on+Google+Cloud)
 <br>
 
