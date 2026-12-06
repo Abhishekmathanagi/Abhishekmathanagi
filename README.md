@@ -2,7 +2,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3c096c,100:9d4edd&height=220&section=header&text=ABHISHEK%20MATHANGI&fontSize=42&fontColor=E0AAFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Agentic%20AI%20%7C%20LLMs%20%7C%20RAG&descAlignY=58&descSize=18" />
 
-<img src="https://user-images.githubusercontent.com/74038190/212897707-026174ef-f09d-4d41-a4bb-c7266f5420b0.gif" width="480">
 
 <br><br>
 
