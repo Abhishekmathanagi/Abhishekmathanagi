@@ -1,9 +1,6 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3c096c,100:9d4edd&height=220&section=header&text=ABHISHEK%20MATHANGI&fontSize=42&fontColor=E0AAFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Agentic%20AI%20%7C%20LLMs%20%7C%20RAG&descAlignY=58&descSize=18" />
-
-<img src="https://user-images.githubusercontent.com/74038190/212897707-026174ef-f09d-4d41-a4bb-c7266f5420b0.gif" width="480">
-
 <br><br>
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=600&lines=Building+with+LangChain+%2B+RAG;Exploring+Agentic+AI+Systems;Python+%7C+PyTorch+%7C+TensorFlow;n8n+%7C+AWS+%7C+GCP+%7C+Docker;Always+learning%2C+always+shipping)
